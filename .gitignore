@@ -1,0 +1,20 @@
+# Compilés & caches
+__pycache__/
+*.pyc
+*.pyo
+*.so
+*.o
+*.a
+build/
+
+# Dépendances locales & environnements
+.venv/
+venv/
+third_party/
+
+# Checkpoints binaires & logs (garder l'historique JSON léger)
+exports/*.pt
+exports/*.pt.tmp
+exports/*.tmp
+*.log
+*.pid
